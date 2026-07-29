@@ -1,0 +1,63 @@
+\documentclass{article}
+
+% Language setting
+\usepackage[english]{babel}
+
+\usepackage{amsmath}
+\usepackage{tikz}
+
+\title{Unit Number}
+\date{}
+
+\author{A.J.Hobson}
+
+\begin{document}
+	\maketitle
+
+	\section{Elementary Linear Programming}
+	\subsection{Feasible regions}
+	\begin{enumerate}
+		\item The equation, $y = mx + c$, of a straight line is satisfied only by points
+			which lie on the line. But it is useful to investigate the conditions
+			under which a point with co-ordinates (x, y) may lie on one side of the line
+			or the other.
+
+		\item For example, the inequality $y < mx + c$ is satisfied by points which
+			lie \textbf{below} the line and the inequality $y > mx + c$ is satisfied by
+			points which lie \textbf{above} the line.
+
+		\item Linear inequalities of the form $Ax + By < 0$ or $Ax + By + C > 0$ may
+			be interpreted in the same way by converting, if necessary, to one of the forms
+			in (2).
+
+		\item Weak inequalities of the form $Ax + By \leq 0$ or $Ax + By + C \geq 0$
+			include the points which lie on the line itself as well as those lying on one
+			side of it.
+
+		\item Several simultaneous linear inequalities may be used to determine a region
+			of the xy-plane throughout which all of the inequalities are satisfied.
+			The region is called the \textbf{"feasible region"}.
+	\end{enumerate}
+
+	\textbf{EXAMPLES}
+	\begin{enumerate}
+		\item Determine the feasible region for the simultaneous inequalities
+			\begin{equation}
+				x \geq 0, \quad y \geq 0, \quad x + y \leq 20, \quad \text{and }3x + 2y \leq
+				48.
+			\end{equation}
+			\textbf{Solution} We require the points of the first quadrant which lie on
+			or below the straight line $y = 20 - x$ and on or below the straight line
+			$y = - \frac{3}{2}x + 16$. The feasible region is shown as the shaded area
+			in the following diagram:
+	\end{enumerate}
+	\begin{tikzpicture}
+		\draw node[anchor=north] {$0$}; \draw[thick,->] (0,0) -- (4.5,0) node[anchor=north
+		west] {$x$}; \draw (0, 3) -- (3,0) node[anchor=north] {$20$}; \draw (0, 4) --
+		(2.5,-1); \draw node[anchor=north] at (1.5, 0) {$16$}; \draw node[anchor=east]
+		at (0, 3) {$20$}; \draw node[anchor=east] at (0, 4) {$24$}; \draw[thick,->] (0,0)
+		-- (0,4.5) node[anchor=south east] {$y$}; \fill[orange] (0,0) -- (2,0) -- (1,2)
+		-- (0,3) -- cycle;
+	\end{tikzpicture}
+      \citation{Hobson}{A.J.}{Elementary Linear Programming}{2024}
+\end{document}
